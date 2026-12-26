@@ -1,5 +1,7 @@
 # Xish Play
 
+[GitHub repository](https://github.com/Xople/Xish-Play)
+
 Local-first desktop watch library for movies, series, and personal videos stored on your
 computer. The app uses Tauri v2, Vue 3, TypeScript, Pinia, SQLite, Rust
 commands, and external player playback.
